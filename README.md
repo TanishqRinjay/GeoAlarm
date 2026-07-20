@@ -113,7 +113,7 @@ All app settings are managed in `src/config.ts`:
 | Setting | Default | Description |
 |---------|---------|-------------|
 | `outerGeofenceRadiusMeters` | 1500m | Outer boundary for area detection |
-| `innerAlarmRadiusMeters` | 400m | Inner boundary that triggers alarm |
+| `innerAlarmRadiusMeters` | 1000m | Inner boundary that triggers alarm |
 | `foregroundPollIntervalMs` | 15s | Location check frequency while app is active |
 | `alarmLoopDurationMs` | 15s | Alarm notification display duration |
 | `autoStopTimeoutMs` | 15s | Auto-stop duration for background monitoring |
